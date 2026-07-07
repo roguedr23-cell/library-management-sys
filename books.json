@@ -1,0 +1,30 @@
+[
+    {
+        "id": 1,
+        "title": "The concubine",
+        "author": "Elechi Amadi",
+        "time_added": "2026-07-01 11:04",
+        "available": true
+    },
+    {
+        "id": 3,
+        "title": "Efuru",
+        "author": "Flora Nwapa",
+        "time_added": "2026-07-01 11:05",
+        "available": true
+    },
+    {
+        "id": 3,
+        "title": "King's Land",
+        "author": "John Birch",
+        "time_added": "2026-07-01 13:03",
+        "available": true
+    },
+    {
+        "id": 4,
+        "title": "Haunted village",
+        "author": "Flora Nwapa",
+        "time_added": "2026-07-01 13:08",
+        "available": true
+    }
+]
